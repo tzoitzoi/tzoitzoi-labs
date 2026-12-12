@@ -19,7 +19,7 @@ function App() {
   return (
     <main>
       <nav className="nav wrap">
-        <a className="brand" href="#"><span className="brand-mark">T</span> TzoiTzoi <span className="brand-light">Labs</span></a>
+        <a className="brand" href="#"><span className="brand-mark">Tz</span> TzoiTzoi <span className="brand-light">Labs</span></a>
         <div className="nav-links"><a href="#projects">Projects</a><a href="#services">What I do</a><a href="#about">About</a><a className="nav-cta" href="mailto:hello@tzoitzoi.com">Contact</a></div>
       </nav>
 
