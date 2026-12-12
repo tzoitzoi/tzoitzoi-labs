@@ -47,7 +47,7 @@ function App() {
 
       <section className="section wrap about" id="about"><div className="eyebrow">ABOUT THE LAB</div><h2>Technology should make<br />work simpler.</h2><p>TzoiTzoi Labs is an independent digital projects space exploring useful applications of AI, analytics and automation. The goal is simple: turn ideas and data into tools people can actually use.</p></section>
 
-      <footer className="footer"><div className="wrap footer-inner"><a className="brand" href="#"><span className="brand-mark">T</span> TzoiTzoi <span className="brand-light">Labs</span></a><span>© 2026 TzoiTzoi Labs. Built with curiosity.</span></div></footer>
+      <footer className="footer"><div className="wrap footer-inner"><a className="brand" href="#"><span className="brand-mark">Tz</span> TzoiTzoi <span className="brand-light">Labs</span></a><span>© 2026 TzoiTzoi Labs. Built with curiosity.</span></div></footer>
     </main>
   )
 }
